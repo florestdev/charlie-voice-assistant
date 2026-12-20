@@ -19,7 +19,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger("server")
 path = pathlib.Path(sys.argv[0]).parent.resolve()
-FFMPEG = r"D:\Florest\Programming\Charlie Voice Assistant\server\ffmpeg-2026-12-17-git-56e11dfd4e-full_build\bin\ffmpeg.exe"
+FFMPEG = "WHERE YOUR FFMPEG LIVES"
 
 # ==================== КОНФИГ ====================
 GPT_URL = "https://gpt.florest.dev/api/chat/completions/create"
